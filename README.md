@@ -102,11 +102,10 @@ The data is saved in the CSV files and the program closes.
 
 ## Project files
 
-```
 bank_account_system/
 ├── bank_account_system.py   # main program
 ├── accounts.csv             # saved account records
 ├── transactions.csv         # saved transaction history
 ├── screenshots/             # output screenshots
 └── README.md                # project documentation
-```
+
